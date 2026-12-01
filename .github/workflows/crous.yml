@@ -26,4 +26,4 @@ jobs:
           git config user.name "crous-bot"
           git config user.email "crous-bot@users.noreply.github.com"
           git add logements_vus.json
-          git diff --cached --quiet || (git commit -m "maj état" && git push)
+          git diff --cached --quiet || (git commit -m "maj état" && git pull --rebase && git push)
