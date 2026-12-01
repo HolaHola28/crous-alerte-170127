@@ -155,7 +155,7 @@ def main():
                      FICHE_URL.format(sid=SEARCH_ID, iid=iid), 5)
     if not nouveaux:
         log(f"Rien de nouveau ({len(actuels)} en ligne).")
-    sauver(vus | nouveaux)
+    sauver(actuels)
 
 
 if __name__ == "__main__":
